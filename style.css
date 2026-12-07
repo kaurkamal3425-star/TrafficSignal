@@ -1,0 +1,156 @@
+/* Spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+h1 {
+    font-size: 50px;
+    font-weight: 900;
+    color: darkblue;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Traffic signal box */
+.signal {
+    width: 200px;
+    background-color: black;
+    padding: 25px;
+    border: 5px solid orange;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Common light styles */
+#redlight,
+#yellowlight,
+#greenlight {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Individual colors */
+#redlight {
+    background-color: red;
+}
+
+#yellowlight {
+    background-color: yellow;
+}
+
+#greenlight {
+    background-color: green;
+    margin-bottom: 0;
+}
+
+/* Text inside lights */
+h2{
+    font-size: 22px;
+    color: white;
+}
+
+/* Yellow text visibility */
+#yellowlight h2{
+    color: black;
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 299px){
+
+    h1{
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .signal{
+        width: 120px;
+        padding: 12px;
+        border-radius: 23px;
+        gap: 13px;
+    }
+
+    #redlight,
+    #yellowlight,
+    #greenlight{
+        width: 55px;
+        height: 55px;
+    }
+
+    h2{
+        font-size: 11px;
+    }
+}
+
+/* SMALL PHONES */
+@media (min-width:300) and (max-width: 480px){
+
+    h1{
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .signal{
+        width: 140px;
+        padding: 15px;
+        border-radius: 25px;
+        gap: 15px;
+    }
+
+    #redlight,
+    #yellowlight,
+    #greenlight{
+        width: 70px;
+        height: 70px;
+    }
+
+    h2{
+        font-size: 14px;
+    }
+}
+
+/* BIG PHONES / TABLETS */
+@media (min-width: 481px) and (max-width: 900px){
+
+    h1{
+        font-size: 42px;
+    }
+
+    .signal{
+        width: 180px;
+        padding: 20px;
+    }
+
+    #redlight,
+    #yellowlight,
+    #greenlight{
+        width: 90px;
+        height: 90px;
+    }
+
+    h2{
+        font-size: 18px;
+    }
+}
+
